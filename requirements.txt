@@ -1,0 +1,46 @@
+# Img2Shadertoy - Dependencies
+# ==============================
+
+# IMPORTANT: For GPU support, use install.bat instead
+# This requirements.txt installs CPU-only versions
+
+# Core ML Framework
+torch>=2.0.0
+torchvision>=0.15.0
+
+# Image Processing
+Pillow>=9.0.0
+
+# Numerical Computing
+numpy>=1.21.0
+
+# ==============================
+# GPU Installation Instructions
+# ==============================
+#
+# Windows with NVIDIA GPU:
+#   Run: install.bat
+#   (Automatically detects GPU and installs CUDA version)
+#
+# Manual GPU Installation (CUDA 11.8):
+#   pip install torch torchvision --index-url https://download.pytorch.org/whl/cu118
+#   pip install numpy>=1.21.0 Pillow>=9.0.0
+#
+# Manual GPU Installation (CUDA 12.1):
+#   pip install torch torchvision --index-url https://download.pytorch.org/whl/cu121
+#   pip install numpy>=1.21.0 Pillow>=9.0.0
+#
+# Check GPU Status:
+#   Run: check_gpu.bat
+#   Or: python -c "import torch; print('CUDA:', torch.cuda.is_available())"
+#
+# CPU-Only Installation:
+#   pip install -r requirements.txt
+#
+# ==============================
+# Tested Versions
+# ==============================
+# Python: 3.8, 3.9, 3.10, 3.11
+# PyTorch: 2.0+
+# CUDA: 11.8, 12.1
+# OS: Windows 10/11, Linux (Ubuntu 20.04+)
